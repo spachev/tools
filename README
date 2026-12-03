@@ -1,0 +1,1 @@
+For pdf2ppt.py: pip install pypdfium2 pillow python-pptx
